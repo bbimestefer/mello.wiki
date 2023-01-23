@@ -1,25 +1,17 @@
 Welcome to the trello-clone wiki!
 
-## [User Stories](https://github.com/mikaelkuniko/yelp_clone/wiki/User-Stories)
+## [User Stories](https://github.com/bbimestefer/trello-clone/wiki/User-Stories)
 
 Details and ideas for user functionality.
 
-## [Feature List](https://github.com/mikaelkuniko/yelp_clone/wiki/Features-List)
+## [Feature List](https://github.com/bbimestefer/trello-clone/wiki/Features-List)
 
 Details for application features.
 
-## [API Documentation]()
-
-API routes used to interact with database.
-
-## [Database Schema]()
+## [Database Schema](https://github.com/bbimestefer/trello-clone/wiki/Database-Schema)
 
 Schema of the SQLAlchemy database used for Trello clone.
 
-## [Redux Store Shape]()
-
-Pseudocode used to visualize Redux Store Shape.
-
-## [Wireframe]()
+## [Wireframe](https://github.com/bbimestefer/trello-clone/wiki/Wireframes)
 
 Outline for CSS design of the Trello Clone.
