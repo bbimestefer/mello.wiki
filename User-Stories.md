@@ -4,7 +4,7 @@
 #### Read
 * A logged in user can view all of their current boards.
 #### Update
-* A logged in user can change the name of their Board and the background color.
+* A logged in user can change the name of their Board.
 #### Delete
 * A logged in user can delete a board if they do not want it.
 
