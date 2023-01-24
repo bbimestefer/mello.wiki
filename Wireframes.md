@@ -1,19 +1,19 @@
 Wireframes for trello.
 
 # Log In / Sign up page
-
-![login-page](https://user-images.githubusercontent.com/72410777/214179151-e9346aaf-f83b-40ea-a617-71db5519fa9b.png)
+![login-page](https://user-images.githubusercontent.com/72410777/214181789-2c75ff4d-41af-4786-8b9d-1f75fc8d7545.png)
 
 # Main page
 
-![main-page](https://user-images.githubusercontent.com/72410777/214179247-b35127ab-5da0-4c2a-9194-d30309592fd3.png)
+![main-page](https://user-images.githubusercontent.com/72410777/214181806-529dfc0c-43f6-4834-aa57-648a33b4ea43.png)
 
 # Board and List view
 
-![board-list-view](https://user-images.githubusercontent.com/72410777/214179273-33eb82a1-1cdf-45b4-beaf-6a9f3b4bef4e.png)
+![board-and-list](https://user-images.githubusercontent.com/72410777/214183625-197ad483-bb93-455b-a112-645a352c6b23.png)
 
 # Card View
 
-![card-view](https://user-images.githubusercontent.com/72410777/214179290-560f79e8-97a6-4b67-8808-bb5f791ea70e.png)
+![card-view](https://user-images.githubusercontent.com/72410777/214181820-bd68b2f7-347a-4c99-802c-48e88771e0d3.png)
+
 
 
