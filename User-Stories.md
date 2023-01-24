@@ -31,32 +31,32 @@
 
 # Board
 ### Create
-* A logged in user can create a board to interact with.
+* As a logged in user, I want to be able to create a board to interact with.
 ### Read
-* A logged in user can view all of their current boards.
+* As a logged in user, I want to be able to view all of my current boards.
 ### Update
-* A logged in user can change the name of their Board.
+* As a logged in user, I want to be able to change the name of my Board.
 ### Delete
-* A logged in user can delete a board if they do not want it.
+* As a logged in user, I want to be able to delete a board if I do not want it.
 
 # List
 ### Create
-* A logged in user can create a list for a board.
+* As a logged in user, I want to be able to create a list for a board.
 ### Read
-* A logged in user can view all of their lists in the board.
+* As a logged in user, I want to be able to view all of my lists in the board.
 ### Update
-* A logged in user can change the name of their List.
+* As a logged in user, I want to be able to change the name of my List.
 ### Delete
-* A logged in user can delete a list if they do not want it.
+* As a logged in user, I want to be able to delete a list if I do not want it.
 
 # Card
 ### Create
-* A logged in user can create a card for a list.
+* As a logged in user, I want to be able to create a card for a list.
 ### Read
-* A logged in user can view all of their cards in the list on their board.
+* As a logged in user, I want to be able to view all of my cards in the list on their board.
 ### Update
-* A logged in user can change the name of their card.
+* As a logged in user, I want to be able to change the name of my card.
 ### Delete
-* A logged in user can delete a card if they do not want it.
+* As a logged in user, I want to be able to delete a card if I do not want it.
 
 
