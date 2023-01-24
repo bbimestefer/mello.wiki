@@ -8,7 +8,7 @@ Details and ideas for user functionality.
 
 Details for application features.
 
-## [Database Schema](https://github.com/bbimestefer/trello-clone/wiki/Database-Schema)
+## [Database Schema](https://github.com/bbimestefer/trello-clone/wiki/Database-Schema-for-first-three-features)
 
 Schema of the SQLAlchemy database used for Trello clone.
 
