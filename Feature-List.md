@@ -11,15 +11,15 @@
 * Logged in users can edit their board.
 * Logged in users can delete a board.
 
-## 3. Lists
+## 3. Cards
+* Logged in users can create a card for their board.
+* Logged in users can edit the name of the card.
+* Logged in users can delete their card from their board.
+
+## 4. Lists
 * Logged in users can create a list in a board.
 * Logged in users can edit the name of the list.
 * Logged in users can delete their list from their board.
-
-## 4. Cards
-* Logged in users can create a card for a list in their board.
-* Logged in users can edit the name of the card.
-* Logged in users can delete their Card from their list.
 
 ## 5. Comments
 * Logged in users can create a comment on their card for productivity.
