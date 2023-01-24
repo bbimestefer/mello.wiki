@@ -29,6 +29,7 @@
 
 ## 6. Adding labels
 * Logged in users can add labels to their cards.
+* Logged in users can delete labels from their cards.
 
 ## 7. Filter
 * Logged in users can search through their boards for a specific list or card
