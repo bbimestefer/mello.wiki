@@ -43,7 +43,7 @@
 ### Create
 * As a logged in user, I want to be able to create a card for a board.
 ### Read
-* As a logged in user, I want to be able to view all of my cards in the list on their board.
+* As a logged in user, I want to be able to view all of my cards in my board.
 ### Update
 * As a logged in user, I want to be able to change the name of my card.
 ### Delete
